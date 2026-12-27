@@ -4,7 +4,7 @@
 <br>
 ![My Skills](https://skillicons.dev/icons?i=js,py,html,css,git,vscode,supabase)
 <br>
-[![zaitseva-web's GitHub Stats](https://www.githubstats.tech/api/card?username=zaitseva-web&theme=gruvbox-material&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=1&contrib_stars=1)](https://www.githubstats.tech)
+
 <a href="https://www.githubstats.tech"><img alt="zaitseva-web's GitHub Stats" src="https://www.githubstats.tech/api/card?username=zaitseva-web&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
